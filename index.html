@@ -1,0 +1,647 @@
+<!doctype html>
+<html lang="es" class="scroll-smooth overflow-x-hidden">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Colegio en Guatemala con educación integral, innovación, valores, inglés, tecnología y excelencia académica. Inscripciones abiertas.">
+  <meta name="keywords" content="colegio Guatemala, educación integral, inscripciones abiertas, colegio privado, inglés, tecnología, valores">
+  <meta name="author" content="PALEIPA">
+  <meta name="theme-color" content="#0D47A1">
+  <meta property="og:title" content="PALEIPA">
+  <meta property="og:description" content="Formando líderes para el futuro con valores, innovación y excelencia académica.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80">
+  <title>PALEIPA | Educación con valores</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Nunito:wght@600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            schoolBlue: '#0D47A1',
+            schoolGreen: '#43A047',
+            softGray: '#F5F7FA'
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Poppins', 'Inter', 'sans-serif'],
+            friendly: ['Nunito', 'Inter', 'sans-serif']
+          },
+          boxShadow: {
+            soft: '0 18px 50px rgba(13, 71, 161, 0.12)',
+            lift: '0 20px 70px rgba(15, 23, 42, 0.14)'
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    :root { color-scheme: light; }
+    .dark { color-scheme: dark; }
+    html, body { max-width: 100%; overflow-x: hidden; }
+    body { font-family: Inter, system-ui, sans-serif; }
+    .hero-bg {
+      background-image:
+        linear-gradient(90deg, rgba(13, 71, 161, .82), rgba(13, 71, 161, .44), rgba(67, 160, 71, .28)),
+        url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1800&q=82');
+      background-position: center;
+      background-size: cover;
+      background-attachment: fixed;
+    }
+    @media (max-width: 768px) {
+      .hero-bg { background-attachment: scroll; }
+    }
+    .glass {
+      background: rgba(255, 255, 255, .76);
+      border: 1px solid rgba(255, 255, 255, .42);
+      backdrop-filter: blur(16px);
+    }
+    .dark .glass {
+      background: rgba(15, 23, 42, .72);
+      border-color: rgba(148, 163, 184, .22);
+    }
+    .masonry { column-count: 1; column-gap: 1rem; }
+    @media (min-width: 640px) { .masonry { column-count: 2; } }
+    @media (min-width: 1024px) { .masonry { column-count: 3; } }
+    .masonry-item { break-inside: avoid; margin-bottom: 1rem; }
+    .skip-link {
+      position: absolute;
+      left: -999px;
+      top: 1rem;
+      z-index: 100;
+      padding: .75rem 1rem;
+      border-radius: .75rem;
+      background: #0D47A1;
+      color: #fff;
+    }
+    .skip-link:focus { left: 1rem; }
+    .timeline-dot { left: -3rem; }
+    @media (min-width: 768px) {
+      .timeline-dot-left { left: auto; right: -3.1rem; }
+      .timeline-dot-right { left: -3.1rem; }
+    }
+  </style>
+</head>
+<body class="overflow-x-hidden bg-white text-slate-800 antialiased transition-colors duration-300 dark:bg-slate-950 dark:text-slate-100">
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <header id="siteHeader" class="fixed inset-x-0 top-0 z-50 border-b border-slate-100 bg-white/95 shadow-sm backdrop-blur-xl transition-all duration-300 dark:border-slate-800 dark:bg-slate-950/94">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 lg:px-8" aria-label="Navegación principal">
+      <a href="#inicio" class="flex items-center gap-3" aria-label="Ir al inicio">
+        <span class="grid h-12 w-12 place-items-center rounded-2xl bg-schoolBlue text-white shadow-soft">
+          <i class="fa-solid fa-graduation-cap text-xl" aria-hidden="true"></i>
+        </span>
+        <span>
+          <span class="block font-display text-base font-extrabold leading-tight text-schoolBlue dark:text-white">PALEIPA</span>
+          <span class="block text-xs font-semibold uppercase tracking-[.18em] text-schoolGreen">Colegio</span>
+        </span>
+      </a>
+
+      <div class="hidden items-center gap-7 text-sm font-semibold text-slate-700 dark:text-slate-200 lg:flex">
+        <a class="transition hover:text-schoolBlue dark:hover:text-schoolGreen" href="#inicio">Inicio</a>
+        <a class="transition hover:text-schoolBlue dark:hover:text-schoolGreen" href="#nosotros">Nosotros</a>
+        <a class="transition hover:text-schoolBlue dark:hover:text-schoolGreen" href="#oferta">Oferta Académica</a>
+        <a class="transition hover:text-schoolBlue dark:hover:text-schoolGreen" href="#galeria">Galería</a>
+        <a class="transition hover:text-schoolBlue dark:hover:text-schoolGreen" href="#admision">Admisiones</a>
+        <a class="transition hover:text-schoolBlue dark:hover:text-schoolGreen" href="#contacto">Contacto</a>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <button id="darkModeToggle" type="button" class="grid h-10 w-10 place-items-center rounded-full border border-slate-200 bg-white text-schoolBlue transition hover:border-schoolGreen hover:text-schoolGreen dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100" aria-label="Cambiar modo oscuro">
+          <i class="fa-solid fa-moon" aria-hidden="true"></i>
+        </button>
+        <a href="#contacto" class="hidden rounded-full bg-schoolGreen px-5 py-3 text-sm font-bold text-white shadow-soft transition hover:-translate-y-0.5 hover:bg-green-600 focus:outline-none focus:ring-4 focus:ring-green-200 sm:inline-flex">
+          Inscripciones Abiertas
+        </a>
+        <button id="menuToggle" type="button" class="grid h-10 w-10 place-items-center rounded-full bg-schoolBlue text-white lg:hidden" aria-controls="mobileMenu" aria-expanded="false" aria-label="Abrir menú">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </nav>
+    <div id="mobileMenu" class="hidden border-t border-slate-100 bg-white px-4 py-4 shadow-lg dark:border-slate-800 dark:bg-slate-950 lg:hidden">
+      <div class="grid gap-3 text-sm font-semibold">
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#oferta">Oferta Académica</a>
+        <a href="#galeria">Galería</a>
+        <a href="#admision">Admisiones</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#contacto" class="mt-2 rounded-full bg-schoolGreen px-5 py-3 text-center text-white">Inscripciones Abiertas</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section id="inicio" class="hero-bg relative min-h-screen overflow-hidden pt-24">
+      <div class="mx-auto flex min-h-[calc(100vh-6rem)] max-w-7xl items-center px-4 py-16 lg:px-8">
+        <div class="max-w-3xl text-white" data-aos="fade-up">
+          <p class="mb-5 inline-flex items-center gap-2 rounded-full bg-white/18 px-4 py-2 text-sm font-bold backdrop-blur">
+            <i class="fa-solid fa-star text-schoolGreen" aria-hidden="true"></i>
+            Educación con valores en Guatemala
+          </p>
+          <h1 class="font-display text-4xl font-extrabold leading-tight sm:text-5xl lg:text-7xl">Formando líderes para el futuro</h1>
+          <p class="mt-6 max-w-2xl text-lg leading-8 text-white/92 sm:text-xl">Educación integral basada en valores, innovación y excelencia académica.</p>
+          <div class="mt-9 flex flex-col gap-3 sm:flex-row">
+            <a href="#nosotros" class="inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-4 font-bold text-schoolBlue shadow-lift transition hover:-translate-y-1">
+              Conocer más <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+            <a href="#contacto" class="inline-flex items-center justify-center gap-2 rounded-full border border-white/60 bg-white/12 px-7 py-4 font-bold text-white backdrop-blur transition hover:-translate-y-1 hover:bg-white/20">
+              Solicitar información <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="absolute bottom-6 left-1/2 hidden -translate-x-1/2 rounded-full bg-white/18 px-4 py-2 text-sm font-semibold text-white backdrop-blur md:block">
+        <i class="fa-solid fa-chevron-down mr-2 animate-bounce" aria-hidden="true"></i> Descubre nuestra propuesta
+      </div>
+    </section>
+
+    <section id="nosotros" class="bg-softGray py-24 dark:bg-slate-900">
+      <div class="mx-auto max-w-7xl px-4 lg:px-8">
+        <div class="grid items-center gap-12 lg:grid-cols-2">
+          <div data-aos="fade-right">
+            <img class="h-full max-h-[620px] w-full rounded-[2rem] object-cover shadow-lift" src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=1200&q=80" alt="Instalaciones modernas de un colegio" loading="lazy">
+          </div>
+          <div data-aos="fade-left">
+            <p class="font-bold uppercase tracking-[.2em] text-schoolGreen">Sobre el colegio</p>
+            <h2 class="mt-3 font-display text-3xl font-extrabold text-schoolBlue dark:text-white sm:text-4xl">Una comunidad educativa que acompaña cada proyecto de vida</h2>
+            <p class="mt-5 leading-8 text-slate-600 dark:text-slate-300">Desde nuestras aulas impulsamos una formación humana, académica, artística y tecnológica para que cada estudiante descubra sus talentos y los ponga al servicio de su comunidad.</p>
+            <div class="mt-8 grid gap-4">
+              <article class="rounded-3xl bg-white p-6 shadow-soft dark:bg-slate-800" data-aos="zoom-in" data-aos-delay="80">
+                <h3 class="font-display text-xl font-bold text-schoolBlue dark:text-white">Misión</h3>
+                <p class="mt-3 text-sm leading-7 text-slate-600 dark:text-slate-300">Ser una institución educativa de reconocido prestigio al servicio de la sociedad guatemalteca en el área rural, que brinde al estudiante una formación integral que le permita capacitarse para su autoaprendizaje como ser humano, adaptarse y desarrollarse exitosamente buscando la excelencia al construir su proyecto de vida, en beneficio personal y de su comunidad.</p>
+              </article>
+              <article class="rounded-3xl bg-white p-6 shadow-soft dark:bg-slate-800" data-aos="zoom-in" data-aos-delay="140">
+                <h3 class="font-display text-xl font-bold text-schoolBlue dark:text-white">Visión</h3>
+                <p class="mt-3 text-sm leading-7 text-slate-600 dark:text-slate-300">Brindar una educación de excelente calidad haciendo énfasis en el desarrollo de habilidades y capacidades, la enseñanza del idioma inglés como segunda lengua, la utilización de la tecnología y la vivencia de los valores humanos.</p>
+              </article>
+              <article class="rounded-3xl bg-white p-6 shadow-soft dark:bg-slate-800" data-aos="zoom-in" data-aos-delay="200">
+                <h3 class="font-display text-xl font-bold text-schoolBlue dark:text-white">Objetivo</h3>
+                <p class="mt-3 text-sm leading-7 text-slate-600 dark:text-slate-300">Brindar a los estudiantes una formación integral que les permita desarrollar su potencial en las áreas humana, social, académica, física y artística.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-24">
+      <div class="mx-auto max-w-7xl px-4 lg:px-8">
+        <div class="mx-auto max-w-3xl text-center" data-aos="fade-up">
+          <p class="font-bold uppercase tracking-[.2em] text-schoolGreen">Valores</p>
+          <h2 class="mt-3 font-display text-3xl font-extrabold text-schoolBlue dark:text-white sm:text-4xl">Principios que se viven cada día</h2>
+        </div>
+        <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <article class="value-card" data-icon="fa-handshake" data-title="Respeto"></article>
+          <article class="value-card" data-icon="fa-clipboard-check" data-title="Responsabilidad"></article>
+          <article class="value-card" data-icon="fa-scale-balanced" data-title="Honestidad"></article>
+          <article class="value-card" data-icon="fa-hands-holding-child" data-title="Solidaridad"></article>
+          <article class="value-card" data-icon="fa-bullseye" data-title="Disciplina"></article>
+          <article class="value-card" data-icon="fa-lightbulb" data-title="Innovación"></article>
+          <article class="value-card" data-icon="fa-people-group" data-title="Trabajo en equipo"></article>
+          <article class="value-card" data-icon="fa-book-open-reader" data-title="Amor por el aprendizaje"></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="oferta" class="bg-softGray py-24 dark:bg-slate-900">
+      <div class="mx-auto max-w-7xl px-4 lg:px-8">
+        <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end" data-aos="fade-up">
+          <div>
+            <p class="font-bold uppercase tracking-[.2em] text-schoolGreen">Oferta académica</p>
+            <h2 class="mt-3 font-display text-3xl font-extrabold text-schoolBlue dark:text-white sm:text-4xl">Etapas diseñadas para crecer con confianza</h2>
+          </div>
+          <a href="#contacto" class="inline-flex w-fit items-center gap-2 rounded-full bg-schoolBlue px-6 py-3 font-bold text-white transition hover:-translate-y-1 hover:bg-blue-800">Solicitar pensum <i class="fa-solid fa-file-lines" aria-hidden="true"></i></a>
+        </div>
+        <div class="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+          <article class="program-card" data-title="Preprimaria" data-img="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=900&q=80" data-text="Estimulación temprana, juego guiado, autonomía y primeras habilidades socioemocionales."></article>
+          <article class="program-card" data-title="Primaria" data-img="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=900&q=80" data-text="Bases sólidas en comunicación, matemáticas, ciencias, inglés, tecnología y valores."></article>
+          <article class="program-card" data-title="Básicos" data-img="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" data-text="Acompañamiento académico y orientación para fortalecer liderazgo, criterio y proyecto personal."></article>
+          <article class="program-card" data-title="Diversificado" data-img="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=80" data-text="Preparación para la universidad, ciudadanía responsable, habilidades digitales y emprendimiento."></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-24">
+      <div class="mx-auto max-w-7xl px-4 lg:px-8">
+        <div class="grid gap-10 lg:grid-cols-[.8fr_1.2fr] lg:items-center">
+          <div data-aos="fade-right">
+            <p class="font-bold uppercase tracking-[.2em] text-schoolGreen">Beneficios</p>
+            <h2 class="mt-3 font-display text-3xl font-extrabold text-schoolBlue dark:text-white sm:text-4xl">Todo lo necesario para aprender mejor</h2>
+            <p class="mt-5 leading-8 text-slate-600 dark:text-slate-300">Un ecosistema educativo completo, cercano y moderno para desarrollar capacidades académicas, físicas, artísticas y humanas.</p>
+          </div>
+          <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3" data-aos="fade-left">
+            <div class="benefit">Docentes capacitados</div>
+            <div class="benefit">Inglés</div>
+            <div class="benefit">Tecnología</div>
+            <div class="benefit">Biblioteca</div>
+            <div class="benefit">Laboratorios</div>
+            <div class="benefit">Deportes</div>
+            <div class="benefit">Arte</div>
+            <div class="benefit">Música</div>
+            <div class="benefit">Educación en valores</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-schoolBlue py-24 text-white">
+      <div class="mx-auto max-w-7xl px-4 lg:px-8">
+        <div class="grid gap-10 lg:grid-cols-2 lg:items-center">
+          <div data-aos="fade-up">
+            <p class="font-bold uppercase tracking-[.2em] text-green-200">Video institucional</p>
+            <h2 class="mt-3 font-display text-3xl font-extrabold sm:text-4xl">Conoce nuestra vida escolar</h2>
+            <p class="mt-5 leading-8 text-white/82">Espacios seguros, estudiantes activos y docentes que enseñan con propósito. Sustituye el enlace por tu video oficial cuando esté disponible.</p>
+          </div>
+          <div class="overflow-hidden rounded-[2rem] shadow-lift" data-aos="zoom-in">
+            <iframe class="aspect-video w-full" src="https://www.youtube.com/embed/5MgBikgcWnY" title="Video institucional del colegio" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-24">
+      <div class="mx-auto max-w-7xl px-4 lg:px-8">
+        <div class="mx-auto max-w-3xl text-center" data-aos="fade-up">
+          <p class="font-bold uppercase tracking-[.2em] text-schoolGreen">Historia</p>
+          <h2 class="mt-3 font-display text-3xl font-extrabold text-schoolBlue dark:text-white sm:text-4xl">Una línea del tiempo construida con comunidad</h2>
+        </div>
+        <div class="relative mx-auto mt-14 max-w-4xl">
+          <div class="absolute left-4 top-0 h-full w-1 rounded-full bg-blue-100 dark:bg-slate-800 md:left-1/2 md:-translate-x-1/2"></div>
+          <article class="timeline-item" data-year="2004" data-title="Fundación" data-text="Nace el proyecto educativo con el compromiso de servir a familias del área rural."></article>
+          <article class="timeline-item" data-year="2010" data-title="Crecimiento académico" data-text="Se fortalecen los niveles de primaria y básicos con docentes especializados."></article>
+          <article class="timeline-item" data-year="2017" data-title="Innovación y tecnología" data-text="Se incorporan recursos digitales, laboratorio y programas de inglés."></article>
+          <article class="timeline-item" data-year="2026" data-title="Educación para el futuro" data-text="Continuamos formando estudiantes líderes, solidarios y preparados para nuevos desafíos."></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria" class="bg-softGray py-24 dark:bg-slate-900">
+      <div class="mx-auto max-w-7xl px-4 lg:px-8">
+        <div class="mx-auto max-w-3xl text-center" data-aos="fade-up">
+          <p class="font-bold uppercase tracking-[.2em] text-schoolGreen">Galería</p>
+          <h2 class="mt-3 font-display text-3xl font-extrabold text-schoolBlue dark:text-white sm:text-4xl">Momentos que hablan de nuestra comunidad</h2>
+        </div>
+        <div class="masonry mt-12" data-aos="fade-up">
+          <a class="glightbox masonry-item block overflow-hidden rounded-3xl shadow-soft" href="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=1400&q=82"><img class="w-full object-cover transition duration-500 hover:scale-105" src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=700&q=76" alt="Estudiantes en biblioteca" loading="lazy"></a>
+          <a class="glightbox masonry-item block overflow-hidden rounded-3xl shadow-soft" href="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1400&q=82"><img class="w-full object-cover transition duration-500 hover:scale-105" src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=700&q=76" alt="Trabajo en equipo en aula" loading="lazy"></a>
+          <a class="glightbox masonry-item block overflow-hidden rounded-3xl shadow-soft" href="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1400&q=82"><img class="w-full object-cover transition duration-500 hover:scale-105" src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=76" alt="Niños aprendiendo en clase" loading="lazy"></a>
+          <a class="glightbox masonry-item block overflow-hidden rounded-3xl shadow-soft" href="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1400&q=82"><img class="w-full object-cover transition duration-500 hover:scale-105" src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=76" alt="Biblioteca escolar" loading="lazy"></a>
+          <a class="glightbox masonry-item block overflow-hidden rounded-3xl shadow-soft" href="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=1400&q=82"><img class="w-full object-cover transition duration-500 hover:scale-105" src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=700&q=76" alt="Deportes escolares" loading="lazy"></a>
+          <a class="glightbox masonry-item block overflow-hidden rounded-3xl shadow-soft" href="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1400&q=82"><img class="w-full object-cover transition duration-500 hover:scale-105" src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=76" alt="Tecnología educativa" loading="lazy"></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20">
+      <div class="mx-auto grid max-w-7xl gap-5 px-4 sm:grid-cols-2 lg:grid-cols-4 lg:px-8">
+        <article class="stat-card" data-target="500" data-suffix="+" data-label="Estudiantes"></article>
+        <article class="stat-card" data-target="40" data-suffix="+" data-label="Docentes"></article>
+        <article class="stat-card" data-target="20" data-suffix="+" data-label="Años de experiencia"></article>
+        <article class="stat-card" data-target="100" data-suffix="%" data-label="Compromiso"></article>
+      </div>
+    </section>
+
+    <section class="bg-softGray py-24 dark:bg-slate-900">
+      <div class="mx-auto max-w-7xl px-4 lg:px-8">
+        <div class="mx-auto max-w-3xl text-center" data-aos="fade-up">
+          <p class="font-bold uppercase tracking-[.2em] text-schoolGreen">Testimonios</p>
+          <h2 class="mt-3 font-display text-3xl font-extrabold text-schoolBlue dark:text-white sm:text-4xl">Familias que confían en nosotros</h2>
+        </div>
+        <div class="swiper testimonialSwiper mt-12" data-aos="fade-up">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide testimonial" data-name="María López" data-role="Madre de familia" data-text="El colegio ha sido un aliado para nuestra familia. Mis hijos aprenden con alegría, disciplina y valores."></div>
+            <div class="swiper-slide testimonial" data-name="Carlos Méndez" data-role="Estudiante" data-text="Me gusta que usamos tecnología, practicamos deportes y los docentes nos motivan a dar lo mejor."></div>
+            <div class="swiper-slide testimonial" data-name="Ana Rodríguez" data-role="Madre de familia" data-text="Encontramos un ambiente seguro, cercano y exigente. La comunicación con el colegio es excelente."></div>
+          </div>
+          <div class="swiper-pagination mt-8"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="admision" class="bg-schoolBlue py-24 text-white">
+      <div class="mx-auto max-w-7xl px-4 lg:px-8">
+        <div class="mx-auto max-w-3xl text-center" data-aos="fade-up">
+          <p class="font-bold uppercase tracking-[.2em] text-green-200">Admisión</p>
+          <h2 class="mt-3 font-display text-3xl font-extrabold sm:text-4xl">Proceso simple y acompañado</h2>
+        </div>
+        <div class="mt-12 grid gap-5 md:grid-cols-4">
+          <article class="admission-step" data-step="1" data-title="Solicitar información"></article>
+          <article class="admission-step" data-step="2" data-title="Presentar documentos"></article>
+          <article class="admission-step" data-step="3" data-title="Entrevista"></article>
+          <article class="admission-step" data-step="4" data-title="Inscripción"></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-24">
+      <div class="mx-auto max-w-5xl px-4 lg:px-8">
+        <div class="mx-auto max-w-3xl text-center" data-aos="fade-up">
+          <p class="font-bold uppercase tracking-[.2em] text-schoolGreen">Preguntas frecuentes</p>
+          <h2 class="mt-3 font-display text-3xl font-extrabold text-schoolBlue dark:text-white sm:text-4xl">Respuestas para iniciar con tranquilidad</h2>
+        </div>
+        <div class="mt-12 space-y-4" data-aos="fade-up">
+          <details class="rounded-3xl bg-softGray p-6 open:shadow-soft dark:bg-slate-900">
+            <summary class="cursor-pointer font-display text-lg font-bold text-schoolBlue dark:text-white">¿Cuándo inicia el proceso de inscripción?</summary>
+            <p class="mt-4 leading-7 text-slate-600 dark:text-slate-300">El proceso está disponible durante el periodo de admisiones. Puedes solicitar información por el formulario, teléfono o WhatsApp.</p>
+          </details>
+          <details class="rounded-3xl bg-softGray p-6 open:shadow-soft dark:bg-slate-900">
+            <summary class="cursor-pointer font-display text-lg font-bold text-schoolBlue dark:text-white">¿Imparten inglés y tecnología?</summary>
+            <p class="mt-4 leading-7 text-slate-600 dark:text-slate-300">Sí. La propuesta académica integra inglés como segunda lengua y uso responsable de tecnología educativa.</p>
+          </details>
+          <details class="rounded-3xl bg-softGray p-6 open:shadow-soft dark:bg-slate-900">
+            <summary class="cursor-pointer font-display text-lg font-bold text-schoolBlue dark:text-white">¿Qué documentos debo presentar?</summary>
+            <p class="mt-4 leading-7 text-slate-600 dark:text-slate-300">El equipo de admisiones comparte una lista actualizada según el nivel académico y acompaña a cada familia durante el proceso.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="bg-softGray py-24 dark:bg-slate-900">
+      <div class="mx-auto max-w-7xl px-4 lg:px-8">
+        <div class="grid gap-10 lg:grid-cols-2">
+          <div data-aos="fade-right">
+            <p class="font-bold uppercase tracking-[.2em] text-schoolGreen">Contacto</p>
+            <h2 class="mt-3 font-display text-3xl font-extrabold text-schoolBlue dark:text-white sm:text-4xl">Solicita información</h2>
+            <p class="mt-5 leading-8 text-slate-600 dark:text-slate-300">Completa el formulario y el equipo de admisiones se comunicará contigo. Para activar EmailJS, reemplaza las llaves en el bloque de configuración del script.</p>
+            <div class="mt-8 grid gap-4">
+              <p class="contact-line"><i class="fa-solid fa-envelope"></i> admisiones@paleipa.edu.gt</p>
+              <p class="contact-line"><i class="fa-solid fa-phone"></i> +502 2222 3333</p>
+              <p class="contact-line"><i class="fa-brands fa-whatsapp"></i> +502 5555 7777</p>
+              <p class="contact-line"><i class="fa-solid fa-location-dot"></i> Guatemala, Guatemala</p>
+              <p class="contact-line"><i class="fa-solid fa-clock"></i> Lunes a viernes, 7:00 a.m. a 4:00 p.m.</p>
+            </div>
+            <div class="mt-8 overflow-hidden rounded-[2rem] shadow-soft">
+              <iframe class="h-72 w-full" title="Mapa del colegio" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Guatemala%20City%20Guatemala&output=embed"></iframe>
+            </div>
+          </div>
+          <form id="contactForm" class="rounded-[2rem] bg-white p-6 shadow-lift dark:bg-slate-800 sm:p-8" data-aos="fade-left">
+            <div class="grid gap-5">
+              <label class="form-field">Nombre
+                <input required name="name" autocomplete="name" type="text" placeholder="Tu nombre completo">
+              </label>
+              <label class="form-field">Correo
+                <input required name="email" autocomplete="email" type="email" placeholder="correo@ejemplo.com">
+              </label>
+              <label class="form-field">Teléfono
+                <input required name="phone" autocomplete="tel" type="tel" placeholder="+502 5555 5555">
+              </label>
+              <label class="form-field">Mensaje
+                <textarea required name="message" rows="5" placeholder="Cuéntanos el nivel de interés y cualquier consulta."></textarea>
+              </label>
+              <button class="inline-flex items-center justify-center gap-2 rounded-full bg-schoolBlue px-7 py-4 font-bold text-white shadow-soft transition hover:-translate-y-1 hover:bg-blue-800" type="submit">
+                Enviar mensaje <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+              </button>
+              <p id="formStatus" class="min-h-6 text-sm font-semibold" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-slate-950 py-14 text-white">
+    <div class="mx-auto grid max-w-7xl gap-10 px-4 md:grid-cols-4 lg:px-8">
+      <div>
+        <div class="flex items-center gap-3">
+          <span class="grid h-12 w-12 place-items-center rounded-2xl bg-schoolGreen text-white"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></span>
+          <span class="font-display text-lg font-extrabold">PALEIPA</span>
+        </div>
+        <p class="mt-5 text-sm leading-7 text-slate-300">Educación integral con valores, innovación y excelencia académica.</p>
+      </div>
+      <div>
+        <h3 class="font-display font-bold">Enlaces rápidos</h3>
+        <div class="mt-4 grid gap-2 text-sm text-slate-300">
+          <a href="#nosotros">Nosotros</a>
+          <a href="#oferta">Oferta Académica</a>
+          <a href="#galeria">Galería</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+      </div>
+      <div>
+        <h3 class="font-display font-bold">Horario</h3>
+        <p class="mt-4 text-sm leading-7 text-slate-300">Lunes a viernes<br>7:00 a.m. a 4:00 p.m.</p>
+      </div>
+      <div>
+        <h3 class="font-display font-bold">Redes sociales</h3>
+        <div class="mt-4 flex gap-3">
+          <a class="social" href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a class="social" href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a class="social" href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a class="social" href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="mx-auto mt-10 max-w-7xl border-t border-white/10 px-4 pt-6 text-center text-sm text-slate-400 lg:px-8">
+      © <span id="year"></span> PALEIPA. Todos los derechos reservados.
+    </div>
+  </footer>
+
+  <a class="fixed bottom-6 left-5 z-40 grid h-14 w-14 place-items-center rounded-full bg-schoolGreen text-2xl text-white shadow-lift transition hover:-translate-y-1" href="https://wa.me/50255557777" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+  </a>
+  <button id="backToTop" class="fixed bottom-6 right-5 z-40 hidden h-12 w-12 place-items-center rounded-full bg-schoolBlue text-white shadow-lift transition hover:-translate-y-1" type="button" aria-label="Volver arriba">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script>
+    const EMAILJS_CONFIG = {
+      publicKey: 'TU_PUBLIC_KEY',
+      serviceId: 'TU_SERVICE_ID',
+      templateId: 'TU_TEMPLATE_ID'
+    };
+
+    const html = document.documentElement;
+    const menuToggle = document.querySelector('#menuToggle');
+    const mobileMenu = document.querySelector('#mobileMenu');
+    const darkModeToggle = document.querySelector('#darkModeToggle');
+    const backToTop = document.querySelector('#backToTop');
+
+    const componentClasses = {
+      card: 'rounded-3xl bg-white p-6 shadow-soft transition duration-300 hover:-translate-y-2 hover:shadow-lift dark:bg-slate-800',
+      icon: 'mb-5 grid h-14 w-14 place-items-center rounded-2xl bg-blue-50 text-2xl text-schoolBlue dark:bg-slate-700 dark:text-green-300'
+    };
+
+    document.querySelectorAll('.value-card').forEach((card, index) => {
+      card.className = `${componentClasses.card} value-card`;
+      card.setAttribute('data-aos', 'fade-up');
+      card.setAttribute('data-aos-delay', String(index * 45));
+      card.innerHTML = `
+        <span class="${componentClasses.icon}"><i class="fa-solid ${card.dataset.icon}" aria-hidden="true"></i></span>
+        <h3 class="font-display text-lg font-bold text-schoolBlue dark:text-white">${card.dataset.title}</h3>
+      `;
+    });
+
+    document.querySelectorAll('.program-card').forEach((card, index) => {
+      card.className = 'overflow-hidden rounded-[2rem] bg-white shadow-soft transition duration-300 hover:-translate-y-2 hover:shadow-lift dark:bg-slate-800';
+      card.setAttribute('data-aos', 'fade-up');
+      card.setAttribute('data-aos-delay', String(index * 80));
+      card.innerHTML = `
+        <img class="h-56 w-full object-cover" src="${card.dataset.img}" alt="${card.dataset.title}" loading="lazy">
+        <div class="p-6">
+          <h3 class="font-display text-2xl font-bold text-schoolBlue dark:text-white">${card.dataset.title}</h3>
+          <p class="mt-3 min-h-24 text-sm leading-7 text-slate-600 dark:text-slate-300">${card.dataset.text}</p>
+          <a href="#contacto" class="mt-5 inline-flex items-center gap-2 font-bold text-schoolGreen">Más información <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      `;
+    });
+
+    document.querySelectorAll('.benefit').forEach((item) => {
+      item.className = 'benefit flex items-center gap-3 rounded-2xl bg-white p-4 font-bold text-slate-700 shadow-soft dark:bg-slate-800 dark:text-slate-100';
+      item.innerHTML = `<span class="grid h-9 w-9 place-items-center rounded-full bg-green-50 text-schoolGreen dark:bg-green-950"><i class="fa-solid fa-check" aria-hidden="true"></i></span>${item.textContent}`;
+    });
+
+    document.querySelectorAll('.timeline-item').forEach((item, index) => {
+      item.className = `timeline-item relative mb-8 ml-12 rounded-3xl bg-white p-6 shadow-soft dark:bg-slate-800 md:w-[46%] ${index % 2 ? 'md:ml-auto' : 'md:mr-auto md:ml-0'}`;
+      const dotSide = index % 2 ? 'timeline-dot-right' : 'timeline-dot-left';
+      item.setAttribute('data-aos', index % 2 ? 'fade-left' : 'fade-right');
+      item.innerHTML = `
+        <span class="timeline-dot ${dotSide} absolute top-7 grid h-9 w-9 place-items-center rounded-full border-4 border-white bg-schoolGreen text-xs font-bold text-white shadow-soft dark:border-slate-950">${item.dataset.year.slice(2)}</span>
+        <p class="font-bold text-schoolGreen">${item.dataset.year}</p>
+        <h3 class="mt-2 font-display text-xl font-bold text-schoolBlue dark:text-white">${item.dataset.title}</h3>
+        <p class="mt-3 leading-7 text-slate-600 dark:text-slate-300">${item.dataset.text}</p>
+      `;
+    });
+
+    document.querySelectorAll('.stat-card').forEach((card) => {
+      card.className = 'stat-card rounded-[2rem] bg-white p-8 text-center shadow-soft dark:bg-slate-800';
+      card.innerHTML = `
+        <p class="counter font-display text-5xl font-extrabold text-schoolBlue dark:text-white" data-target="${card.dataset.target}" data-suffix="${card.dataset.suffix}">0</p>
+        <p class="mt-3 font-bold text-slate-600 dark:text-slate-300">${card.dataset.label}</p>
+      `;
+    });
+
+    document.querySelectorAll('.testimonial').forEach((slide) => {
+      slide.innerHTML = `
+        <article class="mx-auto max-w-3xl rounded-[2rem] bg-white p-8 text-center shadow-soft dark:bg-slate-800">
+          <i class="fa-solid fa-quote-left text-3xl text-schoolGreen" aria-hidden="true"></i>
+          <p class="mt-5 text-lg leading-8 text-slate-700 dark:text-slate-200">${slide.dataset.text}</p>
+          <h3 class="mt-6 font-display text-xl font-bold text-schoolBlue dark:text-white">${slide.dataset.name}</h3>
+          <p class="text-sm font-semibold text-schoolGreen">${slide.dataset.role}</p>
+        </article>
+      `;
+    });
+
+    document.querySelectorAll('.admission-step').forEach((step, index) => {
+      step.className = 'admission-step glass rounded-[2rem] p-6 text-center text-white shadow-soft';
+      step.setAttribute('data-aos', 'zoom-in');
+      step.setAttribute('data-aos-delay', String(index * 80));
+      step.innerHTML = `
+        <span class="mx-auto grid h-14 w-14 place-items-center rounded-full bg-white text-xl font-extrabold text-schoolBlue">${step.dataset.step}</span>
+        <h3 class="mt-5 font-display text-xl font-bold">${step.dataset.title}</h3>
+      `;
+    });
+
+    document.querySelectorAll('.contact-line').forEach((line) => {
+      line.className = 'contact-line flex items-center gap-3 rounded-2xl bg-white p-4 font-semibold text-slate-700 shadow-soft dark:bg-slate-800 dark:text-slate-100';
+      line.querySelector('i').className += ' w-6 text-center text-schoolGreen';
+    });
+
+    document.querySelectorAll('.form-field').forEach((field) => {
+      field.className = 'form-field grid gap-2 text-sm font-bold text-slate-700 dark:text-slate-200';
+      const control = field.querySelector('input, textarea');
+      control.className = 'rounded-2xl border border-slate-200 bg-white px-4 py-3 font-medium text-slate-800 outline-none transition focus:border-schoolGreen focus:ring-4 focus:ring-green-100 dark:border-slate-700 dark:bg-slate-900 dark:text-white dark:focus:ring-green-950';
+    });
+
+    document.querySelectorAll('.social').forEach((link) => {
+      link.className = 'social grid h-10 w-10 place-items-center rounded-full bg-white/10 text-white transition hover:bg-schoolGreen';
+    });
+
+    function setDarkMode(enabled) {
+      html.classList.toggle('dark', enabled);
+      localStorage.setItem('schoolDarkMode', enabled ? 'true' : 'false');
+      darkModeToggle.innerHTML = `<i class="fa-solid ${enabled ? 'fa-sun' : 'fa-moon'}" aria-hidden="true"></i>`;
+    }
+
+    menuToggle.addEventListener('click', () => {
+      const isOpen = !mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden', isOpen);
+      menuToggle.setAttribute('aria-expanded', String(!isOpen));
+      menuToggle.innerHTML = `<i class="fa-solid ${isOpen ? 'fa-bars' : 'fa-xmark'}" aria-hidden="true"></i>`;
+    });
+
+    mobileMenu.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.innerHTML = '<i class="fa-solid fa-bars" aria-hidden="true"></i>';
+      });
+    });
+
+    darkModeToggle.addEventListener('click', () => setDarkMode(!html.classList.contains('dark')));
+    setDarkMode(localStorage.getItem('schoolDarkMode') === 'true');
+
+    const counterObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting || entry.target.dataset.done) return;
+        entry.target.dataset.done = 'true';
+        const target = Number(entry.target.dataset.target);
+        const suffix = entry.target.dataset.suffix || '';
+        const duration = 1600;
+        const start = performance.now();
+        const tick = (now) => {
+          const progress = Math.min((now - start) / duration, 1);
+          entry.target.textContent = `${Math.floor(progress * target)}${suffix}`;
+          if (progress < 1) requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
+      });
+    }, { threshold: .45 });
+    document.querySelectorAll('.counter').forEach((counter) => counterObserver.observe(counter));
+
+    window.addEventListener('scroll', () => {
+      backToTop.classList.toggle('hidden', window.scrollY < 600);
+      backToTop.classList.toggle('grid', window.scrollY >= 600);
+      document.querySelector('#siteHeader').classList.toggle('py-1', window.scrollY > 20);
+    }, { passive: true });
+
+    backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    const form = document.querySelector('#contactForm');
+    const formStatus = document.querySelector('#formStatus');
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      if (EMAILJS_CONFIG.publicKey.includes('TU_')) {
+        formStatus.textContent = 'Formulario listo. Configura EmailJS para activar el envío real.';
+        formStatus.className = 'min-h-6 text-sm font-semibold text-schoolBlue dark:text-green-300';
+        form.reset();
+        return;
+      }
+      try {
+        emailjs.init({ publicKey: EMAILJS_CONFIG.publicKey });
+        await emailjs.sendForm(EMAILJS_CONFIG.serviceId, EMAILJS_CONFIG.templateId, form);
+        formStatus.textContent = 'Mensaje enviado correctamente.';
+        formStatus.className = 'min-h-6 text-sm font-semibold text-schoolGreen';
+        form.reset();
+      } catch (error) {
+        formStatus.textContent = 'No se pudo enviar el mensaje. Intenta nuevamente o contáctanos por WhatsApp.';
+        formStatus.className = 'min-h-6 text-sm font-semibold text-red-600';
+      }
+    });
+
+    document.querySelector('#year').textContent = new Date().getFullYear();
+    AOS.init({ duration: 800, once: true, offset: 80 });
+    GLightbox({ selector: '.glightbox', touchNavigation: true, loop: true });
+    new Swiper('.testimonialSwiper', {
+      loop: true,
+      autoplay: { delay: 4200, disableOnInteraction: false },
+      pagination: { el: '.swiper-pagination', clickable: true },
+      slidesPerView: 1,
+      spaceBetween: 24
+    });
+  </script>
+</body>
+</html>
